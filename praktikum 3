@@ -1,0 +1,12 @@
+Nama : Fajar Istiqomah
+Npm  : 4523210045
+
+1. Memahami Alur Kerja Pertama (Route -> View)
+Sekarang kita akan memodifikasi halaman selamat datang tersebut. Ini akan mengajarkan kita
+alur kerja paling dasar di Laravel.
+  1. Buka Proyek di Code Editor: Buka seluruh folder LaraPress menggunakan VS Code
+  atau editor pilihan Kita.
+  2. Pahami Rute (The Map): Buka file routes/web.php. File ini adalah "peta" atau "daftar
+  alamat" untuk aplikasi web kita. Kita akan melihat kode ini:
+
+  
