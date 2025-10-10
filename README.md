@@ -1,7 +1,7 @@
 Nama : Fajar Istiqomah
 Npm  : 4523210045
 
-# Langkah-Langkah Praktikum (75 Menit)
+# Langkah-Langkah Praktikum 
 Langkah 1: Instalasi Proyek Laravel "LaraPress"
 1. Buka Terminal: Jalankan terminal Kita. Jika menggunakan Laragon, cara termudah
 adalah klik tombol "Terminal" di jendela Laragon. Ini akan membuka terminal di direktori
