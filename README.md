@@ -1,66 +1,89 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+Nama : Fajar Istiqomah
+Npm  : 4523210045
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+# Langkah-Langkah Praktikum (75 Menit)
+Langkah 1: Instalasi Proyek Laravel "LaraPress"
+1. Buka Terminal: Jalankan terminal Kita. Jika menggunakan Laragon, cara termudah
+adalah klik tombol "Terminal" di jendela Laragon. Ini akan membuka terminal di direktori
+yang tepat.
+2. Navigasi ke Direktori Web: Pastikan Kita berada di dalam document root server lokal
+Kita. Untuk Laragon, itu adalah C:\laragon\www. Untuk XAMPP, C:\xampp\htdocs.
+3. Jalankan Perintah Instalasi: Ketik perintah berikut dan tekan Enter. Perintah ini akan
+menyuruh Composer untuk membuat proyek Laravel baru di dalam folder bernama
+LaraPress.
+composer create-project laravel/laravel LaraPress
+4. Proses ini akan memakan waktu beberapa menit karena Composer perlu mengunduh
+semua paket yang dibutuhkan. Pastikan koneksi internet Kita stabil.
+Langkah 2: Menjalankan Aplikasi untuk Pertama Kali
+1. Masuk ke Folder Proyek: Setelah instalasi selesai, masuk ke direktori proyek yang
+baru dibuat.
+cd LaraPress
+2. Jalankan Server Artisan: Gunakan Artisan untuk menyalakan server development
+bawaan Laravel.
+php artisan serve
+3. Lihat Hasilnya: Terminal akan menampilkan alamat server lokal Kita, biasanya seperti
+ini: Server running on [http://127.0.0.1:8000].
+4. Buka web browser Kita, lalu kunjungi alamat http://127.0.0.1:8000. Kita akan disambut
+dengan halaman selamat datang Laravel. Selamat, aplikasi Laravel pertama Kita
+sudah berjalan!
 
-## About Laravel
+<img width="649" height="248" alt="image" src="https://github.com/user-attachments/assets/120fc479-cd74-4192-9a7d-0cc930a46ca4" />
+<img width="672" height="538" alt="image" src="https://github.com/user-attachments/assets/99ffc412-7244-474d-a1dc-bbabc23675e0" />
+<img width="672" height="633" alt="image" src="https://github.com/user-attachments/assets/78cba4a6-85b1-428c-884f-24b71997b69c" />
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+1. Memahami Alur Kerja Pertama (Route -> View)
+Sekarang kita akan memodifikasi halaman selamat datang tersebut. Ini akan mengajarkan kita
+alur kerja paling dasar di Laravel.
+  1. Buka Proyek di Code Editor: Buka seluruh folder LaraPress menggunakan VS Code
+  atau editor pilihan Kita.
+  2. Pahami Rute (The Map): Buka file routes/web.php. File ini adalah "peta" atau "daftar
+  alamat" untuk aplikasi web kita. Kita akan melihat kode ini:
+<img width="260" height="65" alt="image" src="https://github.com/user-attachments/assets/a3600931-edcd-4a2e-a8b8-3a1852faa6ba" />
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+3. Artinya: "Ketika seseorang mengunjungi URL utama (/) menggunakan metode GET,
+carilah dan tampilkan file view yang bernama welcome."
+4. Modifikasi Tampilan (The View):
+○ Sekarang, buka file view tersebut di resources/views/welcome.blade.php.
+○ Kita akan melihat banyak kode HTML. Untuk latihan, hapus semua isinya dan
+ganti dengan kode sederhana ini:
+<img width="540" height="216" alt="image" src="https://github.com/user-attachments/assets/2397d2b7-a728-4346-a4f0-ee459917b00f" />
+<img width="410" height="89" alt="image" src="https://github.com/user-attachments/assets/b0338163-506b-43c4-9ccf-3c246bcdd48a" />
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+5. Simpan & Refresh: Simpan file welcome.blade.php tersebut. Kembali ke browser Kita
+dan refresh halaman http://127.0.0.1:8000. Tampilan halaman sekarang seharusnya
+sudah berubah sesuai dengan kode HTML yang baru Kita tulis.
 
-## Learning Laravel
+2.Membuat Halaman Statis Baru ("Tentang Kami")
+Sekarang kita akan menerapkan apa yang baru saja kita pelajari untuk membuat halaman baru
+dari nol.
+1. Buat Rute Baru:
+○ Kembali ke file routes/web.php.
+○ Di bawah rute yang sudah ada, tambahkan rute baru untuk halaman "Tentang
+Kami".
+<img width="561" height="69" alt="image" src="https://github.com/user-attachments/assets/e86ccadd-d564-434c-a3d4-42ebf32615c9" />
+<img width="722" height="116" alt="image" src="https://github.com/user-attachments/assets/f7bc41af-6f7d-45fd-bf0a-aee203b76dd8" />
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+2. Buat File View Baru:
+○ Di dalam folder resources/views/, buat sebuah file baru bernama
+about.blade.php.
+○ Isi file tersebut dengan konten HTML sederhana:
+<img width="632" height="218" alt="image" src="https://github.com/user-attachments/assets/7f2fb501-f164-4ec5-b3fd-a8e0f12c9abc" />
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+: Tugas Mandiri (10 Menit)
+Untuk memastikan Kita memahami konsepnya, kerjakan tugas kecil berikut:
+1. Buat satu halaman statis baru bernama "Kontak".
+2. Halaman ini harus bisa diakses melalui URL /kontak.
+3. Isi halaman tersebut dengan informasi kontak fiktif (misal: email dan nomor telepon).
+4. Jangan lupa tambahkan link navigasi ke dan dari halaman "Kontak" di halaman lainnya.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Tambahkan Route di routes/web.php
+Buka file:
+<img width="266" height="92" alt="image" src="https://github.com/user-attachments/assets/cac0ec0a-fe1a-4121-bd10-f56eac76896f" />
 
-## Laravel Sponsors
+Buat File View untuk Tiap Halaman
+resources/views/kontak.blade.php
+<img width="544" height="400" alt="image" src="https://github.com/user-attachments/assets/6e6ea297-ebce-45a1-8acb-301b0db80ec2" />
+hasil run :
+<img width="1366" height="685" alt="image" src="https://github.com/user-attachments/assets/ad3afdce-33be-4d84-bf66-5f3c4856d918" />
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
 
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
